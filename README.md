@@ -42,7 +42,7 @@ tests/
 ## Installation
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/dhruvmalviya-gamma/day-1.git
 cd task-management-api
 
 python3 -m venv venv
